@@ -160,6 +160,15 @@ ctrl-alt-shift-cmd-g = 'sticky toggle'
 
 # Specific rules first, so check-further-callbacks has something to stop.
 
+# Every window floats: no tiling, nothing moves on its own. A window stays wherever you put it,
+# and workspaces, moving windows between them, and the hyper `place` keys all still work.
+# check-further-callbacks lets the rules below still run (send to a workspace, fullscreen).
+# Delete this block to go back to tiling for new windows.
+[[on-window-detected]]
+if = 'true'
+check-further-callbacks = true
+run = 'layout floating'
+
 [[on-window-detected]]
 if.app-id = 'com.microsoft.VSCode'
 if.window-title-regex-substring = 'm-imperfect information'
