@@ -116,17 +116,17 @@ alt-shift-cmd-4 = 'layout-snapshot save admin'
 # bindings that every macOS text field honors, so binding them globally would
 # break start-of-line and end-of-line everywhere.
 
-ctrl-1 = ['move-node-to-workspace 1', 'workspace 1']
-ctrl-2 = ['move-node-to-workspace 2', 'workspace 2']
-ctrl-3 = ['move-node-to-workspace 3', 'workspace 3']
-ctrl-4 = ['move-node-to-workspace 4', 'workspace 4']
-ctrl-5 = ['move-node-to-workspace 5', 'workspace 5']
-ctrl-6 = ['move-node-to-workspace 6', 'workspace 6']
-ctrl-7 = ['move-node-to-workspace 7', 'workspace 7']
-ctrl-shift-w = ['move-node-to-workspace W', 'workspace W']
-ctrl-shift-x = ['move-node-to-workspace X', 'workspace X']
-ctrl-shift-y = ['move-node-to-workspace Y', 'workspace Y']
-ctrl-shift-z = ['move-node-to-workspace Z', 'workspace Z']
+ctrl-1 = ['sticky off', 'move-node-to-workspace 1', 'workspace 1']
+ctrl-2 = ['sticky off', 'move-node-to-workspace 2', 'workspace 2']
+ctrl-3 = ['sticky off', 'move-node-to-workspace 3', 'workspace 3']
+ctrl-4 = ['sticky off', 'move-node-to-workspace 4', 'workspace 4']
+ctrl-5 = ['sticky off', 'move-node-to-workspace 5', 'workspace 5']
+ctrl-6 = ['sticky off', 'move-node-to-workspace 6', 'workspace 6']
+ctrl-7 = ['sticky off', 'move-node-to-workspace 7', 'workspace 7']
+ctrl-shift-w = ['sticky off', 'move-node-to-workspace W', 'workspace W']
+ctrl-shift-x = ['sticky off', 'move-node-to-workspace X', 'workspace X']
+ctrl-shift-y = ['sticky off', 'move-node-to-workspace Y', 'workspace Y']
+ctrl-shift-z = ['sticky off', 'move-node-to-workspace Z', 'workspace Z']
 
 # --- ctrl: move around -----------------------------------------------------
 

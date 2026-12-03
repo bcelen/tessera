@@ -69,14 +69,17 @@ Z = 'main'
 
 # --- fix its place----------------------------------------------------------
 
-alt-quote = 'layout scrolling tiles'
-alt-backslash = 'column-width 33% 50% 67%'
+# alt-quote = 'layout scrolling tiles'
+# alt-backslash = 'column-width 33% 50% 67%'
 
 # Hyper-p snaps the focused window into your empty lower half
 # ctrl-alt-shift-cmd-q = ['place --x 920 --y 1178 --width 1400 --height 388', 'sticky on']
-ctrl-alt-shift-cmd-w = ['place --x 2328 --y 1178 --width 748 --height 388', 'sticky on']
-ctrl-alt-shift-cmd-e = ['place --x 3084 --y 1178 --width 748 --height 388', 'sticky on']
-ctrl-alt-shift-cmd-q = ['place --x 0 --y 8 --width 1000 --height 1170', 'sticky on']
+# ctrl-alt-shift-cmd-e = ['place --x 3084 --y 1178 --width 748 --height 388', 'sticky on']
+ctrl-alt-shift-cmd-q = ['place --x 0 --y 8 --width 900 --height 1190', 'sticky on']
+ctrl-alt-shift-cmd-w = ['place --x 908 --y 8 --width 900 --height 1190', 'sticky on']
+ctrl-alt-shift-cmd-e = ['place --x 1816 --y 8 --width 900 --height 1190', 'sticky on']
+ctrl-alt-shift-cmd-r = ['place --x 2724 --y 8 --width 1110 --height 773', 'sticky on']
+ctrl-alt-shift-cmd-t = ['place --x 2724 --y 781 --width 1110 --height 773', 'sticky on']
 
 # Calculator always opens bottom-right
 # [[on-window-detected]]
@@ -100,12 +103,12 @@ alt-backtick = 'workspace-back-and-forth'
 
 # --- alt: layout and size, all punctuation ---------------------------------
 
-alt-slash = 'layout tiles horizontal vertical'
-alt-comma = 'layout accordion horizontal vertical'
-alt-period = 'layout floating tiling'
-alt-semicolon = 'flatten-workspace-tree'
-alt-minus = 'resize smart -50'
-alt-equal = 'resize smart +50'
+# alt-slash = 'layout tiles horizontal vertical'
+# alt-comma = 'layout accordion horizontal vertical'
+# alt-period = 'layout floating tiling'
+# alt-semicolon = 'flatten-workspace-tree'
+# alt-minus = 'resize smart -50'
+# alt-equal = 'resize smart +50'
 
 # --- alt-shift: the two that can lose work ---------------------------------
 
@@ -128,17 +131,17 @@ alt-shift-cmd-4 = 'layout-snapshot save admin'
 # bindings that every macOS text field honors, so binding them globally would
 # break start-of-line and end-of-line everywhere.
 
-ctrl-1 = ['move-node-to-workspace 1', 'workspace 1']
-ctrl-2 = ['move-node-to-workspace 2', 'workspace 2']
-ctrl-3 = ['move-node-to-workspace 3', 'workspace 3']
-ctrl-4 = ['move-node-to-workspace 4', 'workspace 4']
-ctrl-5 = ['move-node-to-workspace 5', 'workspace 5']
-ctrl-6 = ['move-node-to-workspace 6', 'workspace 6']
-ctrl-7 = ['move-node-to-workspace 7', 'workspace 7']
-ctrl-shift-w = ['move-node-to-workspace W', 'workspace W']
-ctrl-shift-x = ['move-node-to-workspace X', 'workspace X']
-ctrl-shift-y = ['move-node-to-workspace Y', 'workspace Y']
-ctrl-shift-z = ['move-node-to-workspace Z', 'workspace Z']
+ctrl-1 = ['sticky off', 'move-node-to-workspace 1', 'workspace 1']
+ctrl-2 = ['sticky off', 'move-node-to-workspace 2', 'workspace 2']
+ctrl-3 = ['sticky off', 'move-node-to-workspace 3', 'workspace 3']
+ctrl-4 = ['sticky off', 'move-node-to-workspace 4', 'workspace 4']
+ctrl-5 = ['sticky off', 'move-node-to-workspace 5', 'workspace 5']
+ctrl-6 = ['sticky off', 'move-node-to-workspace 6', 'workspace 6']
+ctrl-7 = ['sticky off', 'move-node-to-workspace 7', 'workspace 7']
+ctrl-shift-w = ['sticky off', 'move-node-to-workspace W', 'workspace W']
+ctrl-shift-x = ['sticky off', 'move-node-to-workspace X', 'workspace X']
+ctrl-shift-y = ['sticky off', 'move-node-to-workspace Y', 'workspace Y']
+ctrl-shift-z = ['sticky off', 'move-node-to-workspace Z', 'workspace Z']
 
 # --- ctrl: move around -----------------------------------------------------
 
@@ -147,15 +150,15 @@ ctrl-down = 'focus down'
 ctrl-up = 'focus up'
 ctrl-right = 'focus right'
 
-ctrl-shift-left = 'move left'
-ctrl-shift-down = 'move down'
-ctrl-shift-up = 'move up'
-ctrl-shift-right = 'move right'
+# ctrl-shift-left = 'move left'
+# ctrl-shift-down = 'move down'
+# ctrl-shift-up = 'move up'
+# ctrl-shift-right = 'move right'
 
-ctrl-alt-left = 'join-with left'
-ctrl-alt-down = 'join-with down'
-ctrl-alt-up = 'join-with up'
-ctrl-alt-right = 'join-with right'
+# ctrl-alt-left = 'join-with left'
+# ctrl-alt-down = 'join-with down'
+# ctrl-alt-up = 'join-with up'
+# ctrl-alt-right = 'join-with right'
 
 # --- hyper: fork-only commands ---------------------------------------------
 # Caps Lock produces ctrl-alt-shift-cmd via Karabiner. These four do not exist
